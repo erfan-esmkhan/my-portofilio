@@ -1,426 +1,128 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
-    <link rel="stylesheet" href="index.css">
-    <title>Erfan Esmkhani - Portfolio</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b1020">
+  <meta name="description" content="Erfan Esmkhani — Frontend Developer crafting thoughtful, modern web experiences.">
+  <meta property="og:title" content="Erfan Esmkhani — Frontend Developer">
+  <meta property="og:description" content="A little about me, the things I build, and how to get in touch.">
+  <title>Erfan Esmkhani — Frontend Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="index.css">
 </head>
-
 <body>
-    <!-- Navigation -->
-    <header class="container">
-        <div class="page-header">
-            <div class="logo">
-                <a href="#home">E.E.</a>
-            </div>
-            <input type="checkbox" id="click">
-            <label for="click" class="mainicon">
-                <div class="menu">
-                    <i class='bx bx-menu'></i>
-                </div>
-            </label>
-            <ul>
-                <li><a href="#home" class="active nav-link" data-section="home" style="--navAni:1">Home</a></li>
-                <li><a href="#about" class="nav-link" data-section="about" style="--navAni:2">About</a></li>
-                <li><a href="#skills" class="nav-link" data-section="skills" style="--navAni:3">Skills</a></li>
-                <li><a href="#contact" class="nav-link" data-section="contact" style="--navAni:4">Contact</a></li>
-            </ul>
-            <label class="mode">
-                <input type="checkbox" id="darkModeToggle">
-                <i class='bx bxs-moon'></i>
-            </label>
-        </div>
-    </header>
+  <div class="scroll-progress" id="scrollProgress"></div>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="Erfan Esmkhani home"><span class="brand-mark">E</span><span>ERFAN<span class="brand-dot">.</span></span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false"><i class="bx bx-menu"></i></button>
+      <div class="nav-links" id="navLinks">
+        <a class="nav-link active" href="#home">Home</a>
+        <a class="nav-link" href="#about">About</a>
+        <a class="nav-link" href="#skills">Skills</a>
+        <a class="nav-link" href="#projects">Projects</a>
+        <a class="nav-link" href="#contact">Contact</a>
+      </div>
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle color theme"><i class="bx bx-moon"></i></button>
+    </nav>
+  </header>
 
-    <!-- Home Section -->
-    <section id="home" class="section active">
-        <div class="particles-container" id="particles-home"></div>
-        <div class="container">
-            <div class="main">
-                <div class="detail">
-                    <h3>👋 Hello, I'm</h3>
-                    <h1><span class="h1-elem">Erfan</span> Esmkhani</h1>
-                    <h2 class="subtitle">Web Developer & BA Student</h2>
-                    
-                    <div class="intro-text">
-                        <p>I'm a passionate and dedicated Computer Science student at Urmia University of Technology, specializing in modern web development. With a strong foundation in both frontend and backend technologies, I create efficient, scalable, and user-friendly web applications.</p>
-                        
-                        <!-- <div class="highlights">
-                            <div class="highlight-item">
-                                <i class='bx bx-check-circle'></i>
-                                <span>3+ years of web development experience</span>
-                            </div>
-                            <div class="highlight-item">
-                                <i class='bx bx-check-circle'></i>
-                                <span>Expert in React.js & Modern JavaScript</span>
-                            </div>
-                            <div class="highlight-item">
-                                <i class='bx bx-check-circle'></i>
-                                <span>Focus on clean code and best practices</span>
-                            </div>
-                            <div class="highlight-item">
-                                <i class='bx bx-check-circle'></i>
-                                <span>Passionate about UX/UI design</span>
-                            </div>
-                        </div> -->
-                        
-                    </div>
-                    
-                    <div class="cta-buttons">
-                        <a href="#contact" class="btn-primary">Get In Touch</a>
-                        <a href="#projects" class="btn-secondary">View Projects</a>
-                    </div>
-                    
-                    <div class="social">
-                        <a href="https://www.linkedin.com/in/erfan-esmkhani-7669182a6" class="linkedin" target="_blank" style="--socialAni:1" title="LinkedIn"><i class='bx bxl-linkedin'></i></a>
-                        <a class="instagram" href="https://www.instagram.com/erfan.esmkhani" target="_blank" style="--socialAni:2" title="Instagram"><i class='bx bxl-instagram'></i></a>
-                        <a class="github" href="https://github.com/erfan-esmkhan" target="_blank" style="--socialAni:3" title="GitHub"><i class='bx bxl-github'></i></a>
-                        <a class="telegram" href="https://t.me/erfanesmkhani" target="_blank" style="--socialAni:4" title="Telegram"><i class='bx bxl-telegram'></i></a>
-                    </div>
-                </div>
-                
-                <div class="hero-visual">
-                    <div class="visual-container">
-                        <div class="code-window">
-                            <div class="window-header">
-                                <div class="window-dots">
-                                    <span class="dot red"></span>
-                                    <span class="dot yellow"></span>
-                                    <span class="dot green"></span>
-                                </div>
-                                <span class="window-title">portfolio.js</span>
-                            </div>
-                            <div class="window-content">
-                                <pre><code class="javascript">const developer = {
-    name: "Erfan Esmkhani",
-    role: "Web Developer",
-    skills: ["React", "JavaScript", "TypeScript"],
-    university: "Urmia University of Technology",
-    location: "Urmia, Iran",
-    passion: "Creating innovative web solutions"
-};
-
-function buildProject(requirements) {
-    const project = {
-        design: "Modern & Responsive",
-        development: "Clean & Efficient",
-        testing: "Comprehensive",
-        deployment: "Optimized"
-    };
-    return project;
-}</code></pre>
-                            </div>
-                        </div>
-                        
-                        <div class="floating-elements">
-                            <div class="floating-element el1">
-                                <i class='bx bxl-react'></i>
-                            </div>
-                            <div class="floating-element el2">
-                                <i class='bx bxl-javascript'></i>
-                            </div>
-                            <div class="floating-element el3">
-                                <i class='bx bxl-html5'></i>
-                            </div>
-                            <div class="floating-element el4">
-                                <i class='bx bxl-css3'></i>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-glow glow-one"></div><div class="hero-glow glow-two"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <div class="eyebrow"><span class="status-dot"></span> AVAILABLE FOR INTERESTING PROJECTS</div>
+          <p class="hello">Hello, I'm</p>
+          <h1>Erfan <span class="gradient-text">Esmkhani</span><span class="heading-period">.</span></h1>
+          <h2>Frontend Developer <span class="muted">&amp; creative problem solver</span></h2>
+          <p class="hero-description">I turn ideas into clean, responsive and memorable digital experiences. I enjoy building useful products, exploring modern technologies and sweating the small details.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#projects">Explore my work <i class="bx bx-right-arrow-alt"></i></a>
+            <a class="button button-quiet" href="#contact">Let's talk <i class="bx bx-up-right-arrow-alt"></i></a>
+          </div>
+          <div class="social-row" aria-label="Social links">
+            <a href="https://github.com/erfan-esmkhan" target="_blank" rel="noreferrer" aria-label="GitHub" title="GitHub"><i class="bx bxl-github"></i></a>
+            <a href="https://www.instagram.com/erfan.esmkhani" target="_blank" rel="noreferrer" aria-label="Instagram" title="Instagram"><i class="bx bxl-instagram"></i></a>
+            <a href="https://t.me/iam_not_erfan" target="_blank" rel="noreferrer" aria-label="Telegram" title="Telegram"><i class="bx bxl-telegram"></i></a>
+            <a href="https://www.linkedin.com/in/erfan-esmkhani-7669182a6" target="_blank" rel="noreferrer" aria-label="LinkedIn" title="LinkedIn"><i class="bx bxl-linkedin"></i></a>
+          </div>
         </div>
+        <div class="hero-art reveal">
+          <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+          <div class="profile-card">
+            <div class="profile-top"><span class="window-lights"><i></i><i></i><i></i></span><span>developer.profile</span><span class="card-menu">•••</span></div>
+            <div class="profile-content">
+              <div class="avatar-monogram">E<span>.</span></div>
+              <p class="code-muted">const <span class="code-blue">developer</span> = {</p>
+              <p class="code-line"><span class="code-key">name</span>: <span class="code-green">"Erfan Esmkhani"</span>,</p>
+              <p class="code-line"><span class="code-key">role</span>: <span class="code-green">"Frontend Developer"</span>,</p>
+              <p class="code-line"><span class="code-key">stack</span>: [<span class="code-green">"React"</span>, <span class="code-green">"JS"</span>, <span class="code-green">"CSS"</span>],</p>
+              <p class="code-line"><span class="code-key">focus</span>: <span class="code-green">"Great experiences"</span></p>
+              <p class="code-muted">};</p>
+              <div class="profile-footer"><span><i class="bx bx-code-alt"></i> Building with purpose</span><span class="live-pill">● ONLINE</span></div>
+            </div>
+          </div>
+          <div class="floating-chip chip-react"><i class="bx bxl-react"></i> React</div>
+          <div class="floating-chip chip-js"><i class="bx bxl-javascript"></i> JavaScript</div>
+          <div class="floating-chip chip-css"><i class="bx bxl-css3"></i> CSS</div>
+        </div>
+      </div>
+      <a class="scroll-cue" href="#about"><span></span> SCROLL TO EXPLORE</a>
     </section>
 
-    <!-- About Section -->
-    <section id="about" class="section">
-        <div class="particles-container" id="particles-about"></div>
-        <div class="container">
-            <div class="section-header">
-                <h2 class="section-title">About <span class="h1-elem">Me</span></h2>
-                <p class="section-subtitle">Get to know me better</p>
-            </div>
-            <div class="about-content">
-                <div class="about-card" style="--cardAni:1">
-                    <div class="icon-box">
-                        <i class='bx bxs-graduation'></i>
-                    </div>
-                    <h3>Education</h3>
-                    <p>Currently pursuing my Bachelor's degree in Computer Science at Urmia University of Technology. My academic journey has provided me with a strong foundation in algorithms, data structures, and software engineering principles.</p>
-                </div>
-                <div class="about-card" style="--cardAni:2">
-                    <div class="icon-box">
-                        <i class='bx bx-code-alt'></i>
-                    </div>
-                    <h3>Web Development</h3>
-                    <p>Specializing in modern web technologies including React.js, TypeScript, and Node.js. I create responsive, accessible, and high-performance web applications with focus on user experience and clean code architecture.</p>
-                </div>
-                <div class="about-card" style="--cardAni:3">
-                    <div class="icon-box">
-                        <i class='bx bx-rocket'></i>
-                    </div>
-                    <h3>Passion & Goals</h3>
-                    <p>My passion lies in solving complex problems through elegant code and innovative solutions. I aim to contribute to meaningful projects that leverage technology to improve people's lives.</p>
-                </div>
-                <div class="about-card" style="--cardAni:4">
-                    <div class="icon-box">
-                        <i class='bx bx-bulb'></i>
-                    </div>
-                    <h3>Development Philosophy</h3>
-                    <p>I believe in writing code that's not just functional but also maintainable and scalable. Continuous learning and attention to detail are at the core of my development approach.</p>
-                </div>
-            </div>
+    <section class="section section-space" id="about">
+      <div class="container">
+        <div class="section-heading reveal"><span class="section-kicker">A LITTLE INTRODUCTION</span><h2>More than just <span class="gradient-text">code.</span></h2><p>A curious mind, a love for technology, and a focus on making things that feel right.</p></div>
+        <div class="about-layout">
+          <article class="about-panel reveal"><div class="panel-icon"><i class="bx bx-user"></i></div><h3>Who I am</h3><p>I'm a web developer and a university student who enjoys turning complex ideas into simple, intuitive interfaces. I care about thoughtful design, maintainable code and the details that make a product enjoyable to use.</p><p>I'm always learning, experimenting and looking for the next meaningful challenge.</p><a class="text-link" href="#contact">Get in touch <i class="bx bx-right-arrow-alt"></i></a></article>
+          <div class="about-facts">
+            <div class="fact-card reveal"><span class="fact-icon"><i class="bx bx-devices"></i></span><div><h3>Responsive by nature</h3><p>Interfaces that feel at home on every screen.</p></div></div>
+            <div class="fact-card reveal"><span class="fact-icon"><i class="bx bx-layer"></i></span><div><h3>Built with intention</h3><p>Clean structure, reusable components and care.</p></div></div>
+            <div class="fact-card reveal"><span class="fact-icon"><i class="bx bx-bulb"></i></span><div><h3>Always curious</h3><p>Learning new tools and improving every iteration.</p></div></div>
+            <div class="fact-card reveal"><span class="fact-icon"><i class="bx bx-rocket"></i></span><div><h3>From idea to launch</h3><p>Taking projects from the first sketch to deployment.</p></div></div>
+          </div>
         </div>
+      </div>
     </section>
 
-    <!-- Skills Section -->
-    <section id="skills" class="section">
-        <div class="particles-container" id="particles-skills"></div>
-        <div class="container">
-            <div class="section-header">
-                <h2 class="section-title">My <span class="h1-elem">Skills</span></h2>
-                <p class="section-subtitle">Technologies & Tools I Master</p>
-            </div>
-            
-            <div class="skills-grid">
-                <div class="skill-category">
-                    <h3><i class='bx bx-desktop'></i> Frontend Development</h3>
-                    <div class="skill-item" style="--skillAni:1">
-                        <div class="skill-info">
-                            <span><i class='bx bxl-react'></i> React.js</span>
-                            <span>95%</span>
-                        </div>
-                        <div class="skill-bar">
-                            <div class="skill-progress" data-width="95"></div>
-                        </div>
-                    </div>
-                    <div class="skill-item" style="--skillAni:2">
-                        <div class="skill-info">
-                            <span><i class='bx bxl-javascript'></i> JavaScript (ES6+)</span>
-                            <span>98%</span>
-                        </div>
-                        <div class="skill-bar">
-                            <div class="skill-progress" data-width="98"></div>
-                        </div>
-                    </div>
-                    <div class="skill-item" style="--skillAni:3">
-                        <div class="skill-info">
-                            <span><i class='bx bxl-typescript'></i> TypeScript</span>
-                            <span>90%</span>
-                        </div>
-                        <div class="skill-bar">
-                            <div class="skill-progress" data-width="90"></div>
-                        </div>
-                    </div>
-                    <div class="skill-item" style="--skillAni:4">
-                        <div class="skill-info">
-                            <span><i class='bx bxl-html5'></i> HTML5 & CSS3</span>
-                            <span>99%</span>
-                        </div>
-                        <div class="skill-bar">
-                            <div class="skill-progress" data-width="99"></div>
-                        </div>
-                    </div>
-                    <div class="skill-item" style="--skillAni:5">
-                        <div class="skill-info">
-                            <span><i class='bx bxl-nextjs'></i> Next.js</span>
-                            <span>65%</span>
-                        </div>
-                        <div class="skill-bar">
-                            <div class="skill-progress" data-width="65"></div>
-                        </div>
-                    </div>
-                </div>
-                
-                <div class="skill-category">
-                    <h3><i class='bx bx-server'></i> Backend & Tools</h3>
-                    <div class="skill-item" style="--skillAni:6">
-                        <div class="skill-info">
-                            <span><i class='bx bxl-nodejs'></i> Node.js</span>
-                            <span>45%</span>
-                        </div>
-                        <div class="skill-bar">
-                            <div class="skill-progress" data-width="45"></div>
-                        </div>
-                    </div>
-                    <div class="skill-item" style="--skillAni:7">
-                        <div class="skill-info">
-                            <span><i class='bx bxl-python'></i> Python</span>
-                            <span>40%</span>
-                        </div>
-                        <div class="skill-bar">
-                            <div class="skill-progress" data-width="40"></div>
-                        </div>
-                    </div>
-                    <div class="skill-item" style="--skillAni:8">
-                        <div class="skill-info">
-                            <span><i class='bx bxl-git'></i> Git & GitHub</span>
-                            <span>95%</span>
-                        </div>
-                        <div class="skill-bar">
-                            <div class="skill-progress" data-width="95"></div>
-                        </div>
-                    </div>
-                    <div class="skill-item" style="--skillAni:9">
-                        <div class="skill-info">
-                            <span><i class='bx bx-data'></i> MongoDB</span>
-                            <span>80%</span>
-                        </div>
-                        <div class="skill-bar">
-                            <div class="skill-progress" data-width="80"></div>
-                        </div>
-                    </div>
-                    <div class="skill-item" style="--skillAni:10">
-                        <div class="skill-info">
-                            <span><i class='bx bx-cog'></i> REST APIs</span>
-                            <span>92%</span>
-                        </div>
-                        <div class="skill-bar">
-                            <div class="skill-progress" data-width="92"></div>
-                        </div>
-                    </div>
-                </div>
-                
-                <div class="skill-category">
-                    <h3><i class='bx bx-wrench'></i> Additional Skills</h3>
-                    <div class="skill-item" style="--skillAni:11">
-                        <div class="skill-info">
-                            <span><i class='bx bxl-figma'></i> UI/UX Design</span>
-                            <span>85%</span>
-                        </div>
-                        <div class="skill-bar">
-                            <div class="skill-progress" data-width="85"></div>
-                        </div>
-                    </div>
-                    <div class="skill-item" style="--skillAni:12">
-                        <div class="skill-info">
-                            <span><i class='bx bx-mobile-alt'></i> Responsive Design</span>
-                            <span>97%</span>
-                        </div>
-                        <div class="skill-bar">
-                            <div class="skill-progress" data-width="97"></div>
-                        </div>
-                    </div>
-                    <div class="skill-item" style="--skillAni:13">
-                        <div class="skill-info">
-                            <span><i class='bx bx-trending-up'></i> Performance Opt.</span>
-                            <span>90%</span>
-                        </div>
-                        <div class="skill-bar">
-                            <div class="skill-progress" data-width="90"></div>
-                        </div>
-                    </div>
-                    <div class="skill-item" style="--skillAni:14">
-                        <div class="skill-info">
-                            <span><i class='bx bx-test-tube'></i> Testing</span>
-                            <span>83%</span>
-                        </div>
-                        <div class="skill-bar">
-                            <div class="skill-progress" data-width="83"></div>
-                        </div>
-                    </div>
-                    <div class="skill-item" style="--skillAni:15">
-                        <div class="skill-info">
-                            <span><i class='bx bx-cloud'></i> Deployment</span>
-                            <span>87%</span>
-                        </div>
-                        <div class="skill-bar">
-                            <div class="skill-progress" data-width="87"></div>
-                        </div>
-                    </div>
-                </div>
-            </div>
+    <section class="section section-space alt-section" id="skills">
+      <div class="container">
+        <div class="section-heading reveal"><span class="section-kicker">TOOLS OF THE TRADE</span><h2>My <span class="gradient-text">toolkit.</span></h2><p>Technologies and practices I use to bring ideas to life.</p></div>
+        <div class="skills-layout">
+          <article class="skill-panel reveal"><div class="skill-panel-title"><i class="bx bx-window-alt"></i><h3>Frontend</h3></div><div class="skill-tags"><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>React</span><span>Responsive UI</span><span>UI/UX</span></div></article>
+          <article class="skill-panel reveal"><div class="skill-panel-title"><i class="bx bx-server"></i><h3>Backend &amp; data</h3></div><div class="skill-tags"><span>Node.js</span><span>Supabase</span><span>REST APIs</span><span>SQL</span><span>Python</span></div></article>
+          <article class="skill-panel reveal"><div class="skill-panel-title"><i class="bx bx-wrench"></i><h3>Workflow &amp; tools</h3></div><div class="skill-tags"><span>Git</span><span>GitHub</span><span>Vercel</span><span>Figma</span><span>VS Code</span><span>Debugging</span></div></article>
         </div>
+        <div class="tech-strip reveal"><span>WHAT I VALUE</span><b>Clarity</b><i></i><b>Accessibility</b><i></i><b>Performance</b><i></i><b>Continuous learning</b></div>
+      </div>
     </section>
 
-    <!-- Contact Section -->
-    <section id="contact" class="section">
-        <div class="particles-container" id="particles-contact"></div>
-        <div class="container">
-            <div class="section-header">
-                <h2 class="section-title">Contact <span class="h1-elem">Me</span></h2>
-                <p class="section-subtitle">Let's work together</p>
-            </div>
-            <div class="contact-container">
-                <div class="contact-grid">
-                    <div class="contact-item" style="--contactAni:1">
-                        <div class="contact-icon">
-                            <i class='bx bx-envelope'></i>
-                        </div>
-                        <div class="contact-details">
-                            <h3>Email</h3>
-                            <p>erfanesmkhani@gmail.com</p>
-                            <p>erfanesmkhani@outlook.com</p>
-                        </div>
-                    </div>
-                    
-                    <div class="contact-item" style="--contactAni:2">
-                        <div class="contact-icon">
-                            <i class='bx bx-phone'></i>
-                        </div>
-                        <div class="contact-details">
-                            <h3>Phone</h3>
-                            <p>+98 933 467 7146</p>
-                            <p>Available: 9 AM - 6 PM IRST</p>
-                        </div>
-                    </div>
-                    
-                    <div class="contact-item" style="--contactAni:3">
-                        <div class="contact-icon">
-                            <i class='bx bx-globe'></i>
-                        </div>
-                        <div class="contact-details">
-                            <h3>Website</h3>
-                            <p>https://erfanesmkhani.site</p>
-                            <p>Personal Portfolio</p>
-                        </div>
-                    </div>
-                    
-                    <div class="contact-item" style="--contactAni:4">
-                        <div class="contact-icon">
-                            <i class='bx bxl-github'></i>
-                        </div>
-                        <div class="contact-details">
-                            <h3>GitHub</h3>
-                            <p>https://github.com/erfan-esmkhan</p>
-                            <p>Projects & Code</p>
-                        </div>
-                    </div>
-                    
-                    <div class="contact-item" style="--contactAni:5">
-                        <div class="contact-icon">
-                            <i class='bx bxl-linkedin'></i>
-                        </div>
-                        <div class="contact-details">
-                            <h3>LinkedIn</h3>
-                            <p>https://linkedin.com/in/erfan-esmkhani</p>
-                            <p>Professional Profile</p>
-                        </div>
-                    </div>
-                    
-                    <div class="contact-item" style="--contactAni:6">
-                        <div class="contact-icon">
-                            <i class='bx bx-briefcase'></i>
-                        </div>
-                        <div class="contact-details">
-                            <h3>Freelance</h3>
-                            <p>Available for remote work</p>
-                            <p>Worldwide projects</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
+    <section class="section section-space" id="projects">
+      <div class="container">
+        <div class="section-heading reveal"><span class="section-kicker">SELECTED WORK</span><h2>Things I've <span class="gradient-text">built.</span></h2><p>A selection of projects where ideas became working products.</p></div>
+        <div class="projects-grid">
+          <article class="project-card reveal"><div class="project-visual visual-purple"><span class="project-number">01 / WEB APP</span><i class="bx bx-folder-open project-big-icon"></i><div class="visual-caption">TEAM<span>YAR</span></div></div><div class="project-body"><div class="project-meta"><span>React</span><span>Supabase</span><span>Vercel</span></div><h3>TeamYar</h3><p>A collaborative workspace for organizing teams, members and project documents with role-based access.</p><a class="project-link" href="https://github.com/erfan-esmkhan/TeamYar" target="_blank" rel="noreferrer">Explore repository <i class="bx bx-right-arrow-alt"></i></a></div></article>
+          <article class="project-card reveal"><div class="project-visual visual-blue"><span class="project-number">02 / COMMUNITY</span><i class="bx bx-calendar-event project-big-icon"></i><div class="visual-caption">SHAMS<span> COMMUNITY</span></div></div><div class="project-body"><div class="project-meta"><span>Web Design</span><span>JavaScript</span><span>Vercel</span></div><h3>Shams Website</h3><p>A modern website concept for a university community, with activities, publications and event registration.</p><a class="project-link" href="https://github.com/erfan-esmkhan/shams-website" target="_blank" rel="noreferrer">Explore repository <i class="bx bx-right-arrow-alt"></i></a></div></article>
+          <article class="project-card reveal"><div class="project-visual visual-orange"><span class="project-number">03 / CREATIVE</span><i class="bx bx-palette project-big-icon"></i><div class="visual-caption">VANIA<span> ARTWORKS</span></div></div><div class="project-body"><div class="project-meta"><span>Portfolio</span><span>CSS</span><span>Responsive</span></div><h3>Vania Shiri Portfolio</h3><p>An elegant portfolio experience designed to showcase paintings and charcoal artworks.</p><a class="project-link" href="https://github.com/erfan-esmkhan/webpage-shiri" target="_blank" rel="noreferrer">Explore repository <i class="bx bx-right-arrow-alt"></i></a></div></article>
+          <article class="project-card reveal"><div class="project-visual visual-green"><span class="project-number">04 / BUSINESS</span><i class="bx bx-bolt-circle project-big-icon"></i><div class="visual-caption">ELECTRIC<span> STUDIO</span></div></div><div class="project-body"><div class="project-meta"><span>Web Design</span><span>JavaScript</span><span>Vercel</span></div><h3>Mehrdad Alipoor Website</h3><p>A responsive professional website with an electrical engineering visual direction and social links.</p><a class="project-link" href="https://github.com/erfan-esmkhan/webpage-electric" target="_blank" rel="noreferrer">Explore repository <i class="bx bx-right-arrow-alt"></i></a></div></article>
         </div>
+        <div class="projects-more reveal"><a class="button button-outline" href="https://github.com/erfan-esmkhan?tab=repositories" target="_blank" rel="noreferrer">More on GitHub <i class="bx bx-up-right-arrow-alt"></i></a></div>
+      </div>
     </section>
 
-    <!-- Scripts -->
-    <script src="particles.js"></script>
-    <script src="app.js"></script>
-    <script src="script.js"></script>
+    <section class="section section-space contact-section" id="contact">
+      <div class="container">
+        <div class="contact-card reveal"><div class="contact-orb"></div><span class="section-kicker">HAVE AN IDEA?</span><h2>Let's make something<br><span class="gradient-text">great together.</span></h2><p>Have a project in mind, want to collaborate, or just say hello? My inbox is always open.</p><div class="contact-actions"><a class="button button-primary" href="mailto:erfanesmkhani@gmail.com">Send me an email <i class="bx bx-envelope"></i></a><a class="button button-light" href="https://t.me/iam_not_erfan" target="_blank" rel="noreferrer"><i class="bx bxl-telegram"></i> Message on Telegram</a></div><div class="contact-socials"><a href="https://github.com/erfan-esmkhan" target="_blank" rel="noreferrer">GitHub</a><a href="https://www.instagram.com/erfan.esmkhani" target="_blank" rel="noreferrer">Instagram</a><a href="https://www.linkedin.com/in/erfan-esmkhani-7669182a6" target="_blank" rel="noreferrer">LinkedIn</a></div></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer"><div class="container footer-inner"><a class="brand" href="#home"><span class="brand-mark">E</span><span>ERFAN<span class="brand-dot">.</span></span></a><p>Designed &amp; built with care by Erfan Esmkhani.</p><a class="back-top" href="#home" aria-label="Back to top"><i class="bx bx-up-arrow-alt"></i></a><span class="copyright">© <span id="year"></span></span></div></footer>
+  <script src="script.js"></script>
 </body>
-
 </html>
